@@ -1,9 +1,8 @@
-Hallo Willkommen!
+++Hallo Willkommen!
 
 erste Page
 
-`            if (result)            
++`            if (result)            
                 Snackbar.Add(Translator("UpdateSuccess"), MudBlazor.Severity.Success, config => { config.ShowCloseIcon = false; });            
             else
-                Snackbar.Add(Translator("UpdateFail"), MudBlazor.Severity.Success, config => { config.ShowCloseIcon = false; });            
-`
+                Snackbar.Add(Translator("UpdateFail"), MudBlazor.Severity.Success, config => { config.ShowCloseIcon = false; });   +
